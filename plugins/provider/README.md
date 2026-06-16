@@ -294,6 +294,7 @@ configManager.set('routing.tierMapping.reasoning', '<name>');
 | Plugin | Path | Description |
 |--------|------|-------------|
 | **OpenAI** | `plugins/provider/plugin-provider-openai/` | OpenAI GPT models via raw fetch (no SDK) |
+| **Anthropic** | `plugins/provider/plugin-provider-anthropic/` | Anthropic Claude models via raw fetch (no SDK) |
 
 Key files in the OpenAI plugin:
 

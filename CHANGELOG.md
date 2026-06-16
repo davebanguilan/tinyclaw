@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
 
+- `@tinyclaw/plugin-provider-anthropic` — Anthropic Claude provider plugin with pair/unpair tools
 
 ## [2.0.0] - 2026-02-22
 
